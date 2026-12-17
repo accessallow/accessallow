@@ -1,52 +1,144 @@
-# Hi, I'm Pankaj Tiwari
+<a href="https://accessallow.github.io"><img src="./assets/hero.svg" width="100%" alt="Pankaj Tiwari · Principal Engineer · career line from TCS 2015 to AI agents today"/></a>
 
-**Principal Engineer · Full Stack Developer · AWS · AI agents**
+<p align="center">
+  <a href="https://accessallow.github.io"><img src="https://img.shields.io/badge/Portfolio-accessallow.github.io-0a5cff?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/pankaj-tiwari-18168378"><img src="https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:pankajtiwarisagar@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hello-e6261f?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://accessallow.github.io/Pankaj_Tiwari_Resume.pdf"><img src="https://img.shields.io/badge/Resume-PDF-00a05a?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume"/></a>
+</p>
 
-I build data platforms, APIs and web applications, mostly in **Java, Angular, Node.js and AWS CDK**. Over 11.5 years I've worked on scientific, telecom, manufacturing and media-analytics products. Today I'm a tech lead on CAS's Scientific Knowledge Platform (CAS Registry and CAS Reactions), and I build agentic tooling with the **Claude Agent SDK and MCP**.
+<img src="./assets/terminal.svg" width="100%" alt="Terminal: whoami, stack.yml and current focus"/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-accessallow.github.io-0a5cff?style=for-the-badge&logo=githubpages&logoColor=white)](https://accessallow.github.io)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pankaj-tiwari-18168378)
-[![Email](https://img.shields.io/badge/Email-pankajtiwarisagar%40gmail.com-111418?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pankajtiwarisagar@gmail.com)
+## What I build
 
-### What I'm working on
+I've spent 11.5 years building **platforms that move and serve data**: content-ingestion pipelines on Kinesis, search and delivery APIs over MarkLogic, telecom inventory models in Neo4j, and the Angular workbenches people use on top of them. These days I'm a tech lead on CAS's **Scientific Knowledge Platform**, and I build **AI agents** that read code the way an engineer does.
 
-- **SKP SupportBot**: an agentic L2 support bot that does code-aware diagnosis across 120+ repositories, 8 apps and the database (TypeScript, Claude Agent SDK, MCP, AWS CDK, Slack)
-- **CAS Reactions**: product tech lead for the Reaction Analysis Workbench (Java, Node.js, Angular, MarkLogic, AWS)
-- **Cloud economics**: architecture changes and scheduled shutdowns that cut costs on the Authority systems by about 30%
+<table>
+<tr>
+<td width="33%" valign="top">
 
-### Career line
+**Agentic AI**<br/>
+<sub>An L2 support bot on the Claude Agent SDK with MCP tool servers. It diagnoses issues across 120+ repos, 8 apps and the database, straight from Slack.</sub>
 
-```text
-2015 ── TCS ──────────── 2019 ── Cognizant ── 2020 ── Brillio ─────── 2022 ── ACSII ──────────▶ now
-        Nielsen                  John Deere           Ciena/Blue Planet       CAS.org
-        Java · ExtJS             S3 · Spring          Angular · Neo4j         AWS CDK · MarkLogic · AI agents
-   └─ freelance PHP (Laravel / CodeIgniter) 2015–18
-```
+</td>
+<td width="33%" valign="top">
 
-### Highlights
+**Cloud platforms**<br/>
+<sub>AWS CDK infrastructure on ECS, ECR, CodePipeline, Kinesis and DynamoDB. Led a <b>30% cost reduction</b> through architecture changes and scheduled shutdowns.</sub>
+
+</td>
+<td width="33%" valign="top">
+
+**Full-stack products**<br/>
+<sub>Java and Spring Boot or Node.js services behind Angular front ends. Tech lead for teams of 4–6 for more than 7 years.</sub>
+
+</td>
+</tr>
+</table>
+
+## Featured repositories
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### [Omega](https://github.com/accessallow/Omega)
+Agile project planner with a Spring Boot API on **Neo4j + MySQL** and an Angular 14 front end.
+
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![Neo4j](https://img.shields.io/badge/Neo4j-4581C3?style=flat-square&logo=neo4j&logoColor=white) ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+
+</td>
+<td width="50%" valign="top">
+
+### [MicroServices](https://github.com/accessallow/MicroServices) + [SPA](https://github.com/accessallow/MicrosericeSPA)
+Spring Cloud student-records system using Eureka, an API gateway, Hystrix circuit breakers and Docker Compose, with an Angular dashboard.
+
+![Spring Cloud](https://img.shields.io/badge/Spring_Cloud-6DB33F?style=flat-square&logo=spring&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [Workbench](https://github.com/accessallow/workbench-backend) · [frontend](https://github.com/accessallow/workbench-frontend)
+Application workbench: a Spring Boot 3 API with JWT and role-based access, plus an Angular 18 shell built on PrimeNG.
+
+![Spring Boot](https://img.shields.io/badge/Spring_Boot_3-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white) ![Angular](https://img.shields.io/badge/Angular_18-DD0031?style=flat-square&logo=angular&logoColor=white)
+
+</td>
+<td width="50%" valign="top">
+
+### [Live Progress Monitor](https://github.com/accessallow/live-progress-monitor)
+Real-time dashboard for concurrent file-migration jobs, using Spring Boot WebSocket/STOMP to push progress to the browser.
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![WebSocket](https://img.shields.io/badge/WebSocket-STOMP-010101?style=flat-square) ![AngularJS](https://img.shields.io/badge/AngularJS-E23237?style=flat-square&logo=angularjs&logoColor=white)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [Sanchaar ERP](https://github.com/accessallow/ECApp) · [JAT CMS](https://github.com/accessallow/ERP)
+Freelance production apps: an inventory, purchase and supplier ERP for an electronics retailer, and an ads-and-inquiries CMS for an agri startup.
+
+![PHP](https://img.shields.io/badge/CodeIgniter-EF4223?style=flat-square&logo=codeigniter&logoColor=white) ![AngularJS](https://img.shields.io/badge/AngularJS-E23237?style=flat-square&logo=angularjs&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+</td>
+<td width="50%" valign="top">
+
+### [BPI Shell](https://github.com/accessallow/PythonCLI) · [docker-neo4j](https://github.com/accessallow/docker-neo4j)
+A filesystem-style CLI for exploring a Neo4j network-inventory graph, and a one-command Neo4j 5 + APOC sandbox seeded with Northwind.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Neo4j](https://img.shields.io/badge/Neo4j-4581C3?style=flat-square&logo=neo4j&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+
+</td>
+</tr>
+</table>
+
+## Toolbox
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,spring,nodejs,express,ts,python,php,laravel&perline=8" alt="Languages and backend"/><br/>
+  <img src="https://skillicons.dev/icons?i=angular,js,html,css,bootstrap,jquery,react,aws&perline=8" alt="Frontend and cloud"/><br/>
+  <img src="https://skillicons.dev/icons?i=docker,jenkins,gitlab,mysql,postgres,linux,git,idea&perline=8" alt="DevOps and data"/>
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/AWS_CDK-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MarkLogic-C8102E?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Neo4j-4581C3?style=for-the-badge&logo=neo4j&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Quarkus-4695EB?style=for-the-badge&logo=quarkus&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Ext_JS-86BC40?style=for-the-badge&logo=sencha&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Claude_Agent_SDK-D97757?style=for-the-badge&logo=anthropic&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MCP-111418?style=for-the-badge"/>
+</p>
+
+## Career
+
+| When | Where | What |
+|---|---|---|
+| **2022 – now** | **ACSII** · partner CAS.org | Principal Engineer and tech lead: CAS Registry, CAS Reactions, content acquisition, cloud economics, AI support agents |
+| **2020 – 2022** | **Brillio** · client Ciena / Blue Planet | Full stack developer, then team lead: telecom inventory on Angular, Spring and Neo4j. Won a hackathon with BPI CLI |
+| **2019 – 2020** | **Cognizant** · client John Deere | S3 multipart upload service and the Migration 360 data-migration tooling |
+| **2015 – 2018** | **TCS** · client Nielsen | 8 projects: ExtJS apps, Jersey REST middleware, Swing analytics tools, Jenkins build automation |
+
+<details>
+<summary><b>Recognition and extras</b></summary>
+<br/>
 
 - AWS Certified Developer – Associate (2022)
-- Won the Ciena / Blue Planet Hackathon 2022 with **BPI CLI**
-- 7+ years leading teams of 4–6 engineers; 170+ technical interviews conducted
+- Ciena / Blue Planet Hackathon 2022 winner (BPI CLI)
 - Technical presenter at the ACSII annual tech conference in 2023, 2024 and 2025
+- 170+ technical interviews across the ACSII and Brillio panels
+- Open-source fixes: [mtr-datepicker #23](https://github.com/mtrdesign/mtr-datepicker/issues/23), CORS handling in Conductor-OSS orchestration APIs
+- B.E. Computer Science, OIST Bhopal (2015)
 
-### Toolbox
+</details>
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS_CDK-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Neo4j](https://img.shields.io/badge/Neo4j-4581C3?style=flat-square&logo=neo4j&logoColor=white)
-![MarkLogic](https://img.shields.io/badge/MarkLogic-C8102E?style=flat-square)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude_Agent_SDK-D97757?style=flat-square&logo=anthropic&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP-111418?style=flat-square)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/accessallow/accessallow/output/snake-dark.svg"/>
+    <img src="https://raw.githubusercontent.com/accessallow/accessallow/output/snake.svg" alt="Contribution graph being eaten by a snake" width="100%"/>
+  </picture>
+</p>
 
----
-
-<sub>More about my work, projects and experience: **[accessallow.github.io](https://accessallow.github.io)**</sub>
+<p align="center"><sub>Full story, projects and experience at <a href="https://accessallow.github.io"><b>accessallow.github.io</b></a></sub></p>
