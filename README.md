@@ -44,6 +44,22 @@ I've spent 11.5 years building **platforms that move and serve data**: content-i
 
 ## Featured repositories
 
+<a href="https://github.com/accessallow/meridian-platform"><img src="./assets/meridian.svg" width="100%" alt="Meridian CRM Studio workbench illustration"/></a>
+
+### [Meridian Platform](https://github.com/accessallow/meridian-platform) &nbsp;<sub>flagship · 2026</sub>
+
+A **NetBeans-Platform-style application framework for Angular**, for building large desktop-class apps in the browser. It ships with **Meridian CRM Studio** as a sample app.
+
+- **Lookup and module system**: capability tokens, per-module injectors, runtime enable/disable/install, and a semver dependency resolver with cycle detection
+- **Application shell**: docking windows, explorers and property sheets, MultiView editors, wizards, an Output window, a keymap editor and theming
+- **Runtime plugins**: a plugin catalogue and Plugin Manager; plugins are built separately and installed at runtime through **Native Federation**
+- **Quality gate**: strict TypeScript, zero-warning ESLint, enforced module boundaries, Vitest coverage thresholds, Playwright end-to-end and axe accessibility checks in CI
+- **29 Architecture Decision Records** and a developer guide
+
+![Angular](https://img.shields.io/badge/Angular_22-DD0031?style=flat-square&logo=angular&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript_6-3178C6?style=flat-square&logo=typescript&logoColor=white) ![RxJS](https://img.shields.io/badge/RxJS-B7178C?style=flat-square&logo=reactivex&logoColor=white) ![Native Federation](https://img.shields.io/badge/Native_Federation-0a5cff?style=flat-square) ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
+
+<sub>The picture is an illustration of the sample app's layout; the data in it is made up.</sub>
+
 <table>
 <tr>
 <td width="50%" valign="top">
