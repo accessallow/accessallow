@@ -7,6 +7,12 @@
   <a href="https://accessallow.github.io/Pankaj_Tiwari_Resume.pdf"><img src="https://img.shields.io/badge/Resume-PDF-00a05a?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume"/></a>
 </p>
 
+<p align="center">
+  <b>Pune, India</b> &nbsp;·&nbsp;
+  <a href="mailto:pankajtiwarisagar@gmail.com">pankajtiwarisagar@gmail.com</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/pankaj-tiwari-18168378">linkedin.com/in/pankaj-tiwari-18168378</a>
+</p>
+
 <img src="./assets/terminal.svg" width="100%" alt="Terminal: whoami, stack.yml and current focus"/>
 
 ## What I build
