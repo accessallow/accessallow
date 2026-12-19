@@ -60,6 +60,20 @@ A **NetBeans-Platform-style application framework for Angular**, for building la
 
 <sub>The picture is an illustration of the sample app's layout; the data in it is made up.</sub>
 
+<br/>
+
+<a href="https://accessallow.github.io/star-wars-starfighter/"><img src="https://raw.githubusercontent.com/accessallow/star-wars-starfighter/main/assets/gameplay.gif" width="100%" alt="STAR WARS: Rogue Starfighter 3D gameplay — X-Wing dogfight, quad lasers, explosions, and hyperspace jump"/></a>
+
+### [STAR WARS: Rogue Starfighter](https://github.com/accessallow/star-wars-starfighter) &nbsp;<sub>interactive 3D · <a href="https://accessallow.github.io/star-wars-starfighter/">Play Live</a></sub>
+
+A browser-playable **3D Star Wars space combat game** built with pure ES modules, **Three.js**, **WebGL**, and synthesized **Web Audio**.
+
+- **360° X-Wing flight & combat**: chase/cockpit views, auto-stabilization, auto-targeting, focus lock, and continuous quad blaster beams
+- **Stackable overcharge & ordnance**: 3× plasma Laser Boost battery, locking proton torpedoes, and small/large meteoroid destruction & deflection physics
+- **Hyperspace sector progression**: relativistic hyperspace jumps across shifting planetary sectors with tactical radar and real-time X/Y/Z coordinate rulers
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white) ![WebGL](https://img.shields.io/badge/WebGL-990000?style=flat-square&logo=webgl&logoColor=white) ![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?style=flat-square&logo=githubpages&logoColor=white)
+
 <table>
 <tr>
 <td width="50%" valign="top">
