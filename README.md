@@ -64,8 +64,12 @@ A **NetBeans-Platform-style application framework for Angular**, for building la
 
 <table>
 <tr>
-<td width="50%"><a href="https://accessallow.github.io/star-wars-starfighter/"><img src="https://raw.githubusercontent.com/accessallow/star-wars-starfighter/main/assets/gameplay.gif?v=3" width="100%" alt="T-65 X-Wing orbital dogfight over Geonosis Ringed Sector"/></a></td>
-<td width="50%"><a href="https://accessallow.github.io/star-wars-starfighter/"><img src="https://raw.githubusercontent.com/accessallow/star-wars-starfighter/main/assets/jedi_blast.gif?v=3" width="100%" alt="Jedi Blast Wave shockwave and electrical malfunctions over Kessel Maelstrom"/></a></td>
+<td width="50%" align="center"><a href="https://accessallow.github.io/star-wars-starfighter/"><img src="https://raw.githubusercontent.com/accessallow/star-wars-starfighter/main/assets/gameplay.gif?v=3" width="100%" alt="T-65 X-Wing orbital dogfight over Geonosis Ringed Sector"/></a><br/><sub><b>Orbital Dogfight &amp; Quad Lasers</b></sub></td>
+<td width="50%" align="center"><a href="https://accessallow.github.io/star-wars-starfighter/"><img src="https://raw.githubusercontent.com/accessallow/star-wars-starfighter/main/assets/hyperspace_jump.gif?v=3" width="100%" alt="Open-stars turn and hyperspace jump into Mon Cala Reef Orbit"/></a><br/><sub><b>Open-Stars Hyperspace Jump</b></sub></td>
+</tr>
+<tr>
+<td width="50%" align="center"><a href="https://accessallow.github.io/star-wars-starfighter/"><img src="https://raw.githubusercontent.com/accessallow/star-wars-starfighter/main/assets/jedi_blast.gif?v=3" width="100%" alt="Jedi Blast Wave shockwave and electrical malfunctions over Kessel Maelstrom"/></a><br/><sub><b>Jedi Blast Wave &amp; EMP Detonation</b></sub></td>
+<td width="50%" align="center"><a href="https://accessallow.github.io/star-wars-starfighter/"><img src="https://raw.githubusercontent.com/accessallow/star-wars-starfighter/main/assets/cockpit_assault.gif?v=3" width="100%" alt="Cockpit view boost strafing and proton torpedoes over Coruscant"/></a><br/><sub><b>Cockpit Assault &amp; Proton Torpedoes</b></sub></td>
 </tr>
 </table>
 
