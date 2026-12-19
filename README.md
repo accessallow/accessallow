@@ -62,15 +62,20 @@ A **NetBeans-Platform-style application framework for Angular**, for building la
 
 <br/>
 
-<a href="https://accessallow.github.io/star-wars-starfighter/"><img src="https://raw.githubusercontent.com/accessallow/star-wars-starfighter/main/assets/gameplay.gif?v=2" width="100%" alt="STAR WARS: Rogue Starfighter 3D gameplay — X-Wing dogfight, quad lasers, explosions, and hyperspace jump"/></a>
+<table>
+<tr>
+<td width="50%"><a href="https://accessallow.github.io/star-wars-starfighter/"><img src="https://raw.githubusercontent.com/accessallow/star-wars-starfighter/main/assets/gameplay.gif?v=3" width="100%" alt="T-65 X-Wing orbital dogfight over Geonosis Ringed Sector"/></a></td>
+<td width="50%"><a href="https://accessallow.github.io/star-wars-starfighter/"><img src="https://raw.githubusercontent.com/accessallow/star-wars-starfighter/main/assets/jedi_blast.gif?v=3" width="100%" alt="Jedi Blast Wave shockwave and electrical malfunctions over Kessel Maelstrom"/></a></td>
+</tr>
+</table>
 
 ### [STAR WARS: Rogue Starfighter](https://github.com/accessallow/star-wars-starfighter) &nbsp;<sub>interactive 3D · <a href="https://accessallow.github.io/star-wars-starfighter/">Play Live</a></sub>
 
 A browser-playable **3D Star Wars space combat game** built with pure ES modules, **Three.js**, **WebGL**, and synthesized **Web Audio**.
 
-- **360° X-Wing flight & combat**: chase/cockpit views, auto-stabilization, auto-targeting, focus lock, and continuous quad blaster beams
-- **Stackable overcharge, Jedi Blast Wave & ordnance**: 3× plasma Laser Boost battery, 5-stage Jedi Blast Wave (1s electrical malfunction before detonation), locking proton torpedoes, and meteoroid destruction & deflection
-- **Hyperspace sector progression**: relativistic hyperspace jumps across shifting planetary sectors with tactical radar and real-time X/Y/Z coordinate rulers
+- **360° T-65 X-Wing flight & combat**: weathered armor hull with swept S-foils, stepped thruster plumes, chase/cockpit views, auto-stabilization, auto-targeting, focus lock, and continuous quad blaster beams
+- **Stackable overcharge, Jedi Blast Wave & smart AI**: 3× plasma Laser Boost battery, 5-stage Jedi Blast Wave (1s electrical malfunction before detonation), locking proton torpedoes, flanking/evasive Imperial wings, and stage-scaled weapon power
+- **13 painted sectors & open-stars hyperspace jumps**: full-screen panoramic cosmic backdrops shuffling randomly across stages, turning toward open stars before jumping straight into the next sector's dogfight
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white) ![WebGL](https://img.shields.io/badge/WebGL-990000?style=flat-square&logo=webgl&logoColor=white) ![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?style=flat-square&logo=githubpages&logoColor=white)
 
