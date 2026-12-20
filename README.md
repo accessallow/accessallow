@@ -64,12 +64,12 @@ A **NetBeans-Platform-style application framework for Angular**, for building la
 
 <table>
 <tr>
-<td width="50%" align="center"><a href="https://accessallow.github.io/star-wars-starfighter/"><img src="https://raw.githubusercontent.com/accessallow/star-wars-starfighter/main/assets/gameplay.gif?v=3" width="100%" alt="T-65 X-Wing orbital dogfight over Geonosis Ringed Sector"/></a><br/><sub><b>Orbital Dogfight &amp; Quad Lasers</b></sub></td>
-<td width="50%" align="center"><a href="https://accessallow.github.io/star-wars-starfighter/"><img src="https://raw.githubusercontent.com/accessallow/star-wars-starfighter/main/assets/hyperspace_jump.gif?v=3" width="100%" alt="Open-stars turn and hyperspace jump into Mon Cala Reef Orbit"/></a><br/><sub><b>Open-Stars Hyperspace Jump</b></sub></td>
+<td width="50%" align="center"><a href="https://accessallow.github.io/star-wars-starfighter/"><img src="https://raw.githubusercontent.com/accessallow/star-wars-starfighter/main/assets/gameplay.gif?v=4" width="100%" alt="T-65 X-Wing atmospheric dogfight over Bespin Cloud City Sunset"/></a><br/><sub><b>Orbital &amp; Atmospheric Dogfight</b></sub></td>
+<td width="50%" align="center"><a href="https://accessallow.github.io/star-wars-starfighter/"><img src="https://raw.githubusercontent.com/accessallow/star-wars-starfighter/main/assets/hyperspace_jump.gif?v=4" width="100%" alt="Open-stars turn and hyperspace jump into Mon Cala Reef Orbit"/></a><br/><sub><b>Open-Stars Hyperspace Jump</b></sub></td>
 </tr>
 <tr>
-<td width="50%" align="center"><a href="https://accessallow.github.io/star-wars-starfighter/"><img src="https://raw.githubusercontent.com/accessallow/star-wars-starfighter/main/assets/jedi_blast.gif?v=3" width="100%" alt="Jedi Blast Wave shockwave and electrical malfunctions over Kessel Maelstrom"/></a><br/><sub><b>Jedi Blast Wave &amp; EMP Detonation</b></sub></td>
-<td width="50%" align="center"><a href="https://accessallow.github.io/star-wars-starfighter/"><img src="https://raw.githubusercontent.com/accessallow/star-wars-starfighter/main/assets/cockpit_assault.gif?v=3" width="100%" alt="Cockpit view boost strafing and proton torpedoes over Coruscant"/></a><br/><sub><b>Cockpit Assault &amp; Proton Torpedoes</b></sub></td>
+<td width="50%" align="center"><a href="https://accessallow.github.io/star-wars-starfighter/"><img src="https://raw.githubusercontent.com/accessallow/star-wars-starfighter/main/assets/jedi_blast.gif?v=4" width="100%" alt="Jedi Blast Wave shockwave and electrical malfunctions over Kessel Maelstrom"/></a><br/><sub><b>Jedi Blast Wave &amp; EMP Detonation</b></sub></td>
+<td width="50%" align="center"><a href="https://accessallow.github.io/star-wars-starfighter/"><img src="https://raw.githubusercontent.com/accessallow/star-wars-starfighter/main/assets/cockpit_assault.gif?v=4" width="100%" alt="Cockpit view boost strafing and proton torpedoes over Coruscant Core Orbit"/></a><br/><sub><b>Cockpit Assault &amp; Proton Torpedoes</b></sub></td>
 </tr>
 </table>
 
@@ -78,8 +78,8 @@ A **NetBeans-Platform-style application framework for Angular**, for building la
 A browser-playable **3D Star Wars space combat game** built with pure ES modules, **Three.js**, **WebGL**, and synthesized **Web Audio**.
 
 - **360° T-65 X-Wing flight & combat**: weathered armor hull with swept S-foils, stepped thruster plumes, chase/cockpit views, auto-stabilization, auto-targeting, focus lock, and continuous quad blaster beams
-- **Stackable overcharge, Jedi Blast Wave & smart AI**: 3× plasma Laser Boost battery, 5-stage Jedi Blast Wave (1s electrical malfunction before detonation), locking proton torpedoes, flanking/evasive Imperial wings, and stage-scaled weapon power
-- **13 painted sectors & open-stars hyperspace jumps**: full-screen panoramic cosmic backdrops shuffling randomly across stages, turning toward open stars before jumping straight into the next sector's dogfight
+- **Stackable overcharge, Jedi Blast Wave & smart AI**: 3× plasma Laser Boost battery (asteroid-piercing, widened lock cone), 5-stage Jedi Blast Wave (1s electrical malfunction before detonation), locking proton torpedoes, flanking/evasive Imperial wings, and stage-scaled weapon power
+- **18 painted sectors (13 deep space + 5 atmospheric skies)**: full-frame orbital vistas and seamless planetary sky fights (*Bespin*, *Coruscant*, *Scarif*, *Hoth*, *Mustafar* with red stars & distant galaxies), turning to open stars or climbing out of atmosphere before hyperspace jumps
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white) ![WebGL](https://img.shields.io/badge/WebGL-990000?style=flat-square&logo=webgl&logoColor=white) ![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?style=flat-square&logo=githubpages&logoColor=white)
 
