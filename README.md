@@ -44,21 +44,28 @@ I've spent 11.5 years building **platforms that move and serve data**: content-i
 
 ## Featured repositories
 
-<a href="https://github.com/accessallow/meridian-platform"><img src="./assets/meridian.svg" width="100%" alt="Meridian CRM Studio workbench illustration"/></a>
+<a href="https://accessallow.github.io/meridian-platform/"><img src="./assets/meridian/tour.gif" width="100%" alt="Mission Control, a satellite operations console built on Meridian Platform: a globe with six satellites, an alarm, the charts behind it, a running procedure and an operating screen"/></a>
 
-### [Meridian Platform](https://github.com/accessallow/meridian-platform) &nbsp;<sub>flagship · 2026</sub>
+### [Meridian Platform](https://github.com/accessallow/meridian-platform) &nbsp;<sub>flagship · 2026 · <a href="https://accessallow.github.io/meridian-platform/demo/">Live demo</a> · <a href="https://accessallow.github.io/meridian-platform/">Website</a> · <a href="https://accessallow.github.io/meridian-platform/#architecture">Architecture</a></sub>
 
-A **NetBeans-Platform-style application framework for Angular**, for building large desktop-class apps in the browser. It ships with **Meridian CRM Studio** as a sample app.
+An **application framework for Angular** that brings the architecture of the NetBeans Platform to the browser: modules, docking windows, explorers, editors, and plugins that install while the application runs. The showcase built on it is **Mission Control**, a satellite operations console you can use right now, without an account.
 
-- **Lookup and module system**: capability tokens, per-module injectors, runtime enable/disable/install, and a semver dependency resolver with cycle detection
-- **Application shell**: docking windows, explorers and property sheets, MultiView editors, wizards, an Output window, a keymap editor and theming
-- **Runtime plugins**: a plugin catalogue and Plugin Manager; plugins are built separately and installed at runtime through **Native Federation**
-- **Quality gate**: strict TypeScript, zero-warning ESLint, enforced module boundaries, Vitest coverage thresholds, Playwright end-to-end and axe accessibility checks in CI
-- **29 Architecture Decision Records** and a developer guide
+<table>
+<tr>
+<td width="50%" align="center"><a href="https://accessallow.github.io/meridian-platform/demo/"><img src="./assets/meridian/screen.jpg" width="100%" alt="An operating screen: attitude, star tracker, reaction wheels and the steps of the procedure"/></a><br/><sub><b>An operating screen for each task</b></sub></td>
+<td width="50%" align="center"><a href="https://accessallow.github.io/meridian-platform/demo/"><img src="./assets/meridian/procedure.jpg" width="100%" alt="A command on its way through a diagram of the satellite to the battery heater"/></a><br/><sub><b>A procedure repairs a satellite, step by step</b></sub></td>
+</tr>
+</table>
 
-![Angular](https://img.shields.io/badge/Angular_22-DD0031?style=flat-square&logo=angular&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript_6-3178C6?style=flat-square&logo=typescript&logoColor=white) ![RxJS](https://img.shields.io/badge/RxJS-B7178C?style=flat-square&logo=reactivex&logoColor=white) ![Native Federation](https://img.shields.io/badge/Native_Federation-0a5cff?style=flat-square) ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
+- **Lookup and module system**: modules find each other by capability, a semver resolver orders them and refuses cycles, and they can be switched on and off at runtime
+- **Application shell**: docking windows, explorers and property sheets, several editors on one document, wizards, an output window, a keymap editor and theming
+- **Runtime plugins**: built separately, checked by hash and installed into the running application through **Native Federation**
+- **Mission Control on top**: a 3D globe with real SGP4 orbits, live telemetry, alarms, contact planning, and procedures that run on several satellites at once
+- **Quality gate**: enforced module boundaries, 1,000+ unit tests, 98 browser tests, accessibility checks in both themes, and **42 Architecture Decision Records**
 
-<sub>The picture is an illustration of the sample app's layout; the data in it is made up.</sub>
+![Angular](https://img.shields.io/badge/Angular_22-DD0031?style=flat-square&logo=angular&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript_6-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white) ![Native Federation](https://img.shields.io/badge/Native_Federation-0a5cff?style=flat-square) ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
+
+<sub>The orbits are computed for real; the satellites, their telemetry and their faults are invented.</sub>
 
 <br/>
 
